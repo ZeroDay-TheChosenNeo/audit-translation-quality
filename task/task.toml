@@ -1,0 +1,22 @@
+artifacts = ["/app/translation_quality_report.json"]
+
+[task]
+name = "agent-eval/audit-translation-quality"
+description = "Estimate target-domain translation adequacy and critical-error rates from a selectively completed human-review program."
+
+[metadata]
+author_name = "ZeroDay-TheChosenNeo"
+author_email = "271747999+ZeroDay-TheChosenNeo@users.noreply.github.com"
+category = "data_science"
+subcategory = "causal_inference_and_survey_sampling"
+task_objective = ["analyze", "compare_or_select"]
+artifact_type = ["generated_output_artifact"]
+domain = "machine-translation-quality"
+tags = ["two-phase-sampling", "nonresponse", "multilingual-evaluation", "inverse-probability", "selection-bias"]
+expert_time_estimate_hours = 6.0
+difficulty_explanation = """
+The released frame deliberately over-represents high-resource language/domain cells. Review
+invitations favor diagnostic disagreement, while routine adjudication completion depends on the
+unreleased human judgments. An independent forced-completion audit stream identifies the target,
+but several large-sample summaries remain precise, plausible, and substantively wrong.
+"""
